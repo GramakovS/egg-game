@@ -8,7 +8,7 @@ export class StartScene extends Phaser.Scene {
   }
 
   preload() {
-    this.load.image('background', '/src/assets/startScreen.jpg');
+    this.load.image('background', 'assets/startScreen.jpg');
   }
 
   create() {

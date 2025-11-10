@@ -19,8 +19,8 @@ export class GameScene extends Phaser.Scene {
   private restartKey!: Phaser.Input.Keyboard.Key;
 
   preload() {
-    this.load.image('player', '/src/assets/basket.png');
-    this.load.image('egg', `/src/assets/egg.png`);
+    this.load.image('player', 'assets/basket.png');
+    this.load.image('egg', 'assets/egg.png');
   }
 
   create() {
